@@ -1,7 +1,7 @@
 class Solution {
 public:
     string sortVowels(string s) {
-        int n=s.size() ;
+        int n=s.size();
         vector<int> upperCase(26, 0);
         vector<int> lowerCase(26, 0);
         string ans = "";
