@@ -1,8 +1,8 @@
 class Solution {
 public:
     string sortVowels(string s) {
-        int n=s.size();
-        vector<int> upperCase(26, 0);
+        int n=s.size(); 
+        vector<int> upperCase(26, 0) ;
         vector<int> lowerCase(26, 0);
         string ans = "";
         for (int i = 0; i < n; i++) {
