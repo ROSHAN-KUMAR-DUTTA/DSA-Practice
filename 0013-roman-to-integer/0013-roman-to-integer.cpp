@@ -25,7 +25,6 @@ public:
                 integer -= comp(roman[i]);
         }
         integer += comp(roman[n - 1]);
-        if(integer>=0) return integer;
-        return -1;
+        return integer;
     }
 };
