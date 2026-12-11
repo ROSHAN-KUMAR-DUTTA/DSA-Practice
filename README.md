@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/0189-rotate-array) |
 | [0292-nim-game](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/0292-nim-game) |
+| [0415-add-strings](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/0509-fibonacci-number) |
 | [1512-number-of-good-pairs](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/2235-add-two-integers) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/0054-spiral-matrix) |
+| [0415-add-strings](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/0415-add-strings) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Prefix Sum
 |  |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0344-reverse-string](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/0344-reverse-string) |
 | [0409-longest-palindrome](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/0409-longest-palindrome) |
+| [0415-add-strings](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/0415-add-strings) |
 | [1108-defanging-an-ip-address](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/1108-defanging-an-ip-address) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1859-sorting-the-sentence](https://github.com/ROSHAN-KUMAR-DUTTA/DSA-Practice/tree/master/1859-sorting-the-sentence) |
