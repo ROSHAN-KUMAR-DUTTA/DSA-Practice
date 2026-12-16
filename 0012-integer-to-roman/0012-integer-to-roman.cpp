@@ -74,7 +74,7 @@ public:
     }
 
     string intToRoman(int num) {
-        int unittDigit = num % 10;
+        int unittDigit = num % 10 ;
         int tenthhDigit = num % 100 - unittDigit;
         int hundredthhDigit = num % 1000 - (tenthhDigit + unittDigit);
         int thousandthhDigit = (num / 1000) * 1000;
