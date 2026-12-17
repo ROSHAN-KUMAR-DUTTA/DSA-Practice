@@ -2,7 +2,7 @@ class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
         int n = s.size();
-        vector<int> track(256, 0);
+        vector<int> track(256, 0) ;
         int left = 0;
         int right = 0;
         int maxLength = 0;
